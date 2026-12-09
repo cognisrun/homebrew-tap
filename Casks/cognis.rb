@@ -5,10 +5,10 @@ cask "cognis" do
   sha256 arm:   "e6e5f86057366554a4b22039f3d9f83921383eae13713befc3b2dc9befa14b4e",
          intel: "6f560f7f674f1a0306fff23b777c61c8787d0b3630147a730661fee25b4d2657"
 
-  url "https://github.com/fpytloun/cognis/releases/download/macos-v#{version}/cognis-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/cognisrun/cognis/releases/download/macos-v#{version}/cognis-#{version}-macos-#{arch}.dmg"
   name "Cognis"
   desc "Desktop companion for Cognis"
-  homepage "https://github.com/fpytloun/cognis"
+  homepage "https://github.com/cognisrun/cognis"
 
   livecheck do
     url :url
