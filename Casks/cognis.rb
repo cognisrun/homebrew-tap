@@ -1,14 +1,20 @@
 cask "cognis" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.21.0"
-  sha256 arm:   "27a5ed866f0205138d8c556f330e4891732d78aeeffe2a59beaf0e30f9cad1bb",
-         intel: "b9336627ae951f47e9675a293191a119c575a42d371372db97bbb7f53407cade"
+  version "0.22.0"
+  sha256 arm:   "e6e5f86057366554a4b22039f3d9f83921383eae13713befc3b2dc9befa14b4e",
+         intel: "6f560f7f674f1a0306fff23b777c61c8787d0b3630147a730661fee25b4d2657"
 
   url "https://github.com/fpytloun/cognis/releases/download/macos-v#{version}/cognis-#{version}-macos-#{arch}.dmg"
   name "Cognis"
   desc "Desktop companion for Cognis"
   homepage "https://github.com/fpytloun/cognis"
+
+  livecheck do
+    url :url
+    regex(/^macos[._-]v?(\d+(?:\.\d+)+)$/i)
+    strategy :git
+  end
 
   depends_on macos: :sequoia
 
