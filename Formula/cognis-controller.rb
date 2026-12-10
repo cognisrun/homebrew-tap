@@ -1,8 +1,8 @@
 class CognisController < Formula
-  desc "Cognis controller: web app, API and agent orchestration"
+  desc "Web app, API and agent orchestration for Cognis"
   homepage "https://cognis.run"
-  url "https://files.pythonhosted.org/packages/76/30/fc051e66b6ab7fe8af10c66af51b6ebd39554763be860b91f42a2c09b597/cognis_controller-0.22.0-py3-none-any.whl"
-  sha256 "91e2bc50c1b416109e2bda5932ff858cfb3c2f358ec01fa4c157abda79ef9305"
+  url "https://files.pythonhosted.org/packages/27/b0/4a3a3eb79dac759828c7bc7dae87cc18c3949847ec6c545be27999b456e2/cognis_controller-0.22.2-py3-none-any.whl"
+  sha256 "6ddbebf75b5e11cf500b7770363cef290b98ed9eaa52ddbaca84f9958ddc4ac8"
   license "BUSL-1.1"
 
   depends_on "python@3.12"
@@ -14,6 +14,12 @@ class CognisController < Formula
     uv = formula_opt_bin("uv")/"uv"
     system uv, "venv", "--python", formula_opt_bin("python@3.12")/"python3.12", libexec
     system uv, "pip", "install", "--python", libexec/"bin/python", "cognis-controller==#{version}"
+    if OS.mac?
+      # PDFium is loaded by path. Keep a short install ID to fit the wheel's Mach-O header.
+      pdfium = libexec/"lib/python3.12/site-packages/pypdfium2_raw/libpdfium.dylib"
+      system "/usr/bin/install_name_tool", "-id", "@rpath/libpdfium.dylib", pdfium
+      system "/usr/bin/codesign", "--force", "--sign", "-", pdfium
+    end
     (bin/"cognis-controller").write_env_script libexec/"bin/cognis-controller", PYTHONNOUSERSITE: "1"
   end
 
