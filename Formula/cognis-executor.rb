@@ -2,11 +2,11 @@ class CognisExecutor < Formula
   desc "Standalone remote executor for Cognis"
   homepage "https://github.com/cognisrun/cognis"
   if Hardware::CPU.arm?
-    url "https://github.com/cognisrun/cognis/releases/download/v0.22.0/cognis-executor-0.22.0-macos-arm64.tar.gz"
-    sha256 "dc096c86d8ba77d91ec509e3fad24f5406bffe5884a3adbb76df601a47a3a141"
+    url "https://github.com/cognisrun/cognis/releases/download/v0.22.2/cognis-executor-0.22.2-macos-arm64.tar.gz"
+    sha256 "9d7579d4eae37697162d271a55a70deccfe8d03b5111d5224fab44e8bb0a8c67"
   else
-    url "https://github.com/cognisrun/cognis/releases/download/v0.22.0/cognis-executor-0.22.0-macos-x86_64.tar.gz"
-    sha256 "11576a6a5aba1410d0f6ee561a75fa851664de794e48cae0c4565a01affbde03"
+    url "https://github.com/cognisrun/cognis/releases/download/v0.22.2/cognis-executor-0.22.2-macos-x86_64.tar.gz"
+    sha256 "267417186cbbed60ccd1a82536087e9dc2c9041bba389402b2a5d23843ebffe6"
   end
 
   depends_on "cairo"
