@@ -1,11 +1,11 @@
 cask "cognis" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.22.5"
-  sha256 arm:   "452249d9e504610bffbafe3ecf9818d60be7544554e485a06d4a697ee4d3ad83",
-         intel: "5f60cee27705c9e2d8f9270ae00a4f94f4fbd532e8a259000e35b91a3e888388"
+  version "0.25.0"
+  sha256 arm:   "eb2b06df235553727c53639936c403ee6a70b6a139a5b140facd472108951351",
+         intel: "a810e0f50588ec7522a182be6d8745963e6e7009283395c3ffb1dcac6081ed01"
 
-  url "https://github.com/cognisrun/cognis/releases/download/macos-v#{version}/cognis-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/cognisrun/cognis/releases/download/v#{version}/cognis-#{version}-macos-#{arch}.dmg"
   name "Cognis"
   desc "Desktop companion for Cognis"
   homepage "https://github.com/cognisrun/cognis"
