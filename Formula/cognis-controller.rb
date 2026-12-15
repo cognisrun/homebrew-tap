@@ -1,8 +1,8 @@
 class CognisController < Formula
   desc "Web app, API and agent orchestration for Cognis"
   homepage "https://cognis.run"
-  url "https://files.pythonhosted.org/packages/76/61/958219040489100b57907898ab490f5da1267f3616af368336da60ebfedf/cognis_controller-0.25.0-py3-none-any.whl"
-  sha256 "0349355506d3ccca34592f9422943d4d6215d83323f8c624c5f789e5b2008e0c"
+  url "https://files.pythonhosted.org/packages/00/c3/765fe4de4982a85d0af4f1453b4f6b7450327c604a931742a001dd7378c8/cognis_controller-0.25.1-py3-none-any.whl"
+  sha256 "3b7a1ef41bad1334ed26f6a313bbf8db99fbe15cdaff16a7371bc5f95f9b03c5"
   license "BUSL-1.1"
 
   depends_on "python@3.12"
