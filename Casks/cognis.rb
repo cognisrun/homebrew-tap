@@ -1,9 +1,9 @@
 cask "cognis" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.28.0"
-  sha256 arm:   "4c8a608560aae685b7277cfe05279e0d52519b6e6440afb841fa95d90003cfeb",
-         intel: "01571e0c436c024c69a05fa2f816887f11ced1c0f22a4cd764dee16e7359e9fc"
+  version "0.29.0"
+  sha256 arm:   "d221d0add942b2174d8b623cef7484981cd88fe9b8473e2bd53217be47fcaab3",
+         intel: "8c01494cb17a0afdb0af6ce1d59f9c4646431334f4b59f41539ac9f9c3592d5a"
 
   url "https://github.com/cognisrun/cognis/releases/download/v#{version}/cognis-#{version}-macos-#{arch}.dmg"
   name "Cognis"
